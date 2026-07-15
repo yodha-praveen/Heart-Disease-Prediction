@@ -4,8 +4,6 @@ venv/
 .env
 # Python cache files
 __pycache__/
-# Jupyter notebook checkpoints
-.ipynb_checkpoints/
 # VS code settings
 .vscode/
 # OS geneated files
