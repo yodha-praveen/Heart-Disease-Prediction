@@ -61,6 +61,12 @@ After training and tuning multiple classification models, the **KNN** performed 
 
 | [ Decision Tree ] | [0.80] | [0.83] | [0.71] | [0.76] | [0.79] |
 
+## Analysis
+
+**The Accuracy Winner:** The **KNN(K-Nearest Neighbors)** model emerged as the top performer with an F1-Score of **0.915**. It demonstrated the most robust balance in classification, making it the most reliable model for raw prediction accuracy in this specific test.
+
+**The Clinical Interpretability Winner:** While **KNN** performed best on metrics, the **Tuned Random Forest remains a critical component of this project.Its ability to provide **Feature Importance** rankings allow clinicians to understand the specific risk factors - such as chest pain type or maximum heart rate - driving a patient's risk profile. 
+
 ## Key Insights
 Analysis of the models highlights the following clinical attributes as the most significant predictors for cardiovascular risk:
 
