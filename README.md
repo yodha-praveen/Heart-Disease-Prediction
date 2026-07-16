@@ -1,7 +1,7 @@
 # Heart Disease Prediction: Cardiovascular Risk Detection
 
 ## Overview
-This project focuses on predicting the presence of heart disease in patients using various machine learning classification models. by analyzing clinical and non-invasive test data, the goal is to accurately classify cardiovascular risk and extract key insights into the risk factors associated with heart disease.
+This project focuses on predicting the presence of heart disease in patients using various machine learning classification models. By analyzing clinical and non-invasive test data, the goal is to accurately classify cardiovascular risk and extract key insights into the risk factors associated with heart disease.
 
 ## Project Workflow
 The analysis and model development are entirely contained within the 'UCI CVD Prediction.ipynb' notebook. The workflow is structured as follows:
@@ -65,7 +65,7 @@ After training and tuning multiple classification models, the **KNN** performed 
 
 **The Accuracy Winner:** The **KNN(K-Nearest Neighbors)** model emerged as the top performer with an F1-Score of **0.915**. It demonstrated the most robust balance in classification, making it the most reliable model for raw prediction accuracy in this specific test.
 
-**The Clinical Interpretability Winner:** While **KNN** performed best on metrics, the **Tuned Random Forest remains a critical component of this project.Its ability to provide **Feature Importance** rankings allow clinicians to understand the specific risk factors - such as chest pain type or maximum heart rate - driving a patient's risk profile. 
+**The Clinical Interpretability Winner:** While **KNN** performed best on metrics, the **Tuned Random Forest** remains a critical component of this project.Its ability to provide **Feature Importance** rankings allow clinicians to understand the specific risk factors - such as chest pain type or maximum heart rate - driving a patient's risk profile. 
 
 ## Key Insights
 Analysis of the models highlights the following clinical attributes as the most significant predictors for cardiovascular risk:
