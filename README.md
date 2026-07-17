@@ -54,3 +54,6 @@ streamlit run app.py
 
 **4. Make Predictions**
 Use the sidebar or main interface to adjust the clinical parameters. Click the prediction button to evaluate the patient's cardiovascular risk profile based on the loaded Random Forest model.
+
+##  Live Demo
+Check out the live web application here: **[Heart Disease Prediction App](https://cvd-heart-disease-prediction.streamlit.app/)**
